@@ -1,0 +1,33 @@
+{
+  "page_title": "Maturity Action",
+  "description": "Choose what happens when your FD matures",
+  "options": [
+    {
+      "type": "Auto Renewal",
+      "description": "Automatically reinvest at prevailing rates",
+      "benefits": [
+        "No manual intervention required",
+        "Continues earning interest",
+        "Maintains investment discipline"
+      ],
+      "selected": false
+    },
+    {
+      "type": "Auto Closure",
+      "description": "Transfer maturity amount to your account",
+      "benefits": [
+        "Immediate access to funds",
+        "Flexibility to reinvest elsewhere",
+        "Principal + interest credited"
+      ],
+      "selected": false
+    }
+  ],
+  "actions": [
+    {
+      "label": "Continue",
+      "type": "button",
+      "color": "orange"
+    }
+  ]
+}

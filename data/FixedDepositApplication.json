@@ -1,0 +1,37 @@
+{
+  "title": "Fixed Deposit Application",
+  "subtitle": "Enter your application number",
+  "form": {
+    "fields": [
+      {
+        "label": "Application Number",
+        "optional": true,
+        "type": "text",
+        "placeholder": "Enter your application number",
+        "name": "applicationNumber"
+      }
+    ],
+    "buttons": [
+      {
+        "text": "Continue",
+        "type": "submit",
+        "style": {
+          "backgroundColor": "#F58220",
+          "textColor": "#FFFFFF"
+        }
+      }
+    ]
+  },
+  "style": {
+    "backgroundGradient": {
+      "startColor": "#FFFFFF",
+      "endColor": "#D6D7FB"
+    },
+    "card": {
+      "backgroundColor": "#FFFFFF",
+      "borderRadius": "12px",
+      "padding": "20px",
+      "shadow": true
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "Application Successful",
+  "message": "Your Fixed Deposit application has been successfully initiated",
+  "thank_you_message": "Thank you! We have shared your FD details on your Email and WhatsApp",
+  "application_summary": {
+    "application_number": "FD2024001234",
+    "reference_number": "SRY8L0J7G34B",
+    "customer_name": "John Doe",
+    "investment_amount": "₹ 1,00,000"
+  },
+  "details_shared_via": {
+    "whatsapp_number": "+91 98765 43210",
+    "email_address": "john.doe@email.com"
+  },
+  "need_help_section": {
+    "customer_care_phone_number": ["1800-xxx-xxx (Toll free)"],
+    "email_support_address": "support@suryodaybank.com",
+    "visit_nearest_bank": "Visit your nearest Suryoday Bank"
+  },
+  "start_new_fd_application_button": "Start a New FD Application"
+}

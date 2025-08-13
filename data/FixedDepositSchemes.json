@@ -1,0 +1,47 @@
+{
+  "best_rate": {
+    "rate": "7.75%",
+    "label": "Best Rate"
+  },
+  "fixed_deposit_schemes": {
+    "description": "Choose from our best-in-class interest rates",
+    "schemes": [
+      {
+        "type": "Regular FD",
+        "tenure": "1-3 yrs",
+        "rate": "7.25%",
+        "rate_type": "Per Annum"
+      },
+      {
+        "type": "Senior citizen FD",
+        "tenure": "1-5 yrs",
+        "rate": "7.75%",
+        "rate_type": "Per Annum",
+        "tag": "Premium Rate"
+      },
+      {
+        "type": "Flexi FD",
+        "tenure": "1-10 yrs",
+        "rate": "7.00%",
+        "rate_type": "Per Annum"
+      }
+    ]
+  },
+  "why_choose": {
+    "title": "Why Choose Suryoday FD?",
+    "benefits": [
+      {
+        "title": "Safe & Secure",
+        "description": "RBI insured deposits up to ₹5 lakhs"
+      },
+      {
+        "title": "High Returns",
+        "description": "Competitive interest rates in the market"
+      },
+      {
+        "title": "Flexible Tenure",
+        "description": "Choose from 6 months to 10 years"
+      }
+    ]
+  }
+}

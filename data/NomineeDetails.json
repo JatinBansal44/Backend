@@ -1,0 +1,64 @@
+{
+  "page_title": "Nominee Details",
+  "add_nominee_details": {
+    "options": ["No", "Yes"],
+    "selected": "Yes"
+  },
+  "fields": [
+    {
+      "label": "Nominee Name",
+      "name": "nominee_name",
+      "type": "text",
+      "placeholder": "Enter nominee's full name",
+      "required": true
+    },
+    {
+      "label": "Relationship with Nominee",
+      "name": "relationship_with_nominee",
+      "type": "dropdown",
+      "options": [
+        "Father",
+        "Mother",
+        "Son",
+        "Daughter",
+        "Brother",
+        "Sister",
+        "Husband",
+        "Wife",
+        "Grandfather",
+        "Grandmother",
+        "Grandson",
+        "Granddaughter",
+        "Uncle",
+        "Aunt",
+        "Nephew",
+        "Niece",
+        "Cousin",
+        "Friend",
+        "Other"
+      ],
+      "required": true
+    },
+    {
+      "label": "Nominee Address",
+      "name": "nominee_address",
+      "type": "textarea",
+      "placeholder": "Enter nominee's complete address",
+      "required": false
+    },
+    {
+      "label": "Nominee Date of Birth",
+      "name": "nominee_dob",
+      "type": "date",
+      "placeholder": "Pick a Date",
+      "required": false
+    }
+  ],
+  "actions": [
+    {
+      "label": "Continue",
+      "type": "button",
+      "color": "orange"
+    }
+  ]
+}

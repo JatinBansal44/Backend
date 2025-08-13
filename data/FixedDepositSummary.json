@@ -1,0 +1,34 @@
+{
+  "page_title": "Fixed Deposit Summary",
+  "description": "Please review your FD details before confirmation",
+  "investment_details": {
+    "application_number": "FD2024001234",
+    "investment_amount": "₹1,00,000",
+    "tenure": "3 Years",
+    "interest_rate": "7.75% p.a.",
+    "interest_payout": "Quarterly",
+    "interest_earned": "Quarterly",
+    "maturity_action": "Auto Renewal",
+    "maturity_amount": "₹1,25,734"
+  },
+  "personal_nominee_details": {
+    "customer_name": "John Doe",
+    "nominee_name": "Jane Doe",
+    "nominee_relation": "Spouse",
+    "credit_account": {
+      "account_number": "1234567890123456",
+      "ifsc_code": "SURY0001234"
+    }
+  },
+  "investment_timeline": {
+    "start_date": "8/8/2025",
+    "maturity_date": "5/6/2027"
+  },
+  "actions": [
+    {
+      "label": "Confirm & Fund your FD",
+      "type": "button",
+      "color": "orange"
+    }
+  ]
+}

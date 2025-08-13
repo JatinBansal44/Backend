@@ -1,0 +1,25 @@
+{
+  "page_title": "Maturity Credit Details",
+  "description": "Account for interest credits during renewal",
+  "account_details": {
+    "account_holder_name": "John Doe",
+    "account_number": "1234567890123456",
+    "bank_name": "Suryoday Bank",
+    "ifsc_code": "SURY0001234",
+    "verified": true
+  },
+  "credit_schedule": {
+    "interest_credits": "Quarterly",
+    "renewal_date": "At Maturity",
+    "renewal_amount": "Principal + Accrued Interest"
+  },
+  "actions": [
+    {
+      "label": "Continue",
+      "type": "button",
+      "color": "orange"
+    }
+  ]
+}
+
+

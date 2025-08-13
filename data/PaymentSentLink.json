@@ -1,0 +1,16 @@
+{
+  "page_title": "Payment Link Sent",
+  "subtitle": "Payment link has been sent to your registered contact details",
+  "status_message": {
+    "title": "Payment Link Generated Successfully",
+    "description": "Secure payment link has been sent via WhatsApp & SMS to complete your FD application"
+  },
+  "payment_link_sent_to": {
+    "mobile": "+91 98765 43210",
+    "email": "john.doe@email.com"
+  },
+  "investment_timeline": {
+    "application_number": "FD2024001234",
+    "amount_to_pay": "₹1,00,000"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "page_title": "Interest Payout Option",
+  "description": "Choose how you want to receive your interest payments",
+  "options": [
+    {
+      "type": "Monthly",
+      "description": "Receive interest every month",
+      "example": {
+        "principal": "₹1,00,000",
+        "rate": "7.75%",
+        "payout_amount": "₹646 per month"
+      },
+      "tag": "Regular monthly income",
+      "selected": true
+    },
+    {
+      "type": "Quarterly",
+      "description": "Receive interest every 3 months",
+      "example": {
+        "principal": "₹1,00,000",
+        "rate": "7.75%",
+        "payout_amount": "₹1,938 per quarter"
+      },
+      "tag": "Cashflow Management",
+      "selected": false
+    },
+    {
+      "type": "Cumulative",
+      "description": "Receive interest once a year",
+      "example": {
+        "principal": "₹1,00,000",
+        "rate": "7.75%",
+        "payout_amount": "₹7,750 per year"
+      },
+      "tag": "Compounding Effect",
+      "selected": false
+    }
+  ],
+  "actions": [
+    {
+      "label": "Continue",
+      "type": "button",
+      "color": "orange"
+    }
+  ]
+}

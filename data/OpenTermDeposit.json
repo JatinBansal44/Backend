@@ -1,0 +1,33 @@
+{
+  "page_title": "Open Term Deposit",
+  "fixed_deposit": {
+    "investment_amount": {
+      "min": "₹10,000",
+      "max": "₹10,00,000",
+      "selected": "₹1,00,000"
+    },
+    "investment_duration": {
+      "min": "6 months",
+      "max": "10 years",
+      "selected": {
+        "months": 36,
+        "years_months": "3 years 0 months"
+      }
+    }
+  },
+  "maturity_calculation": {
+    "principal": "₹1,00,000",
+    "interest_rate": "7.5% p.a.",
+    "interest_earned": "₹24,230",
+    "maturity_amount": "₹1,24,230",
+    "duration_months": 36
+  },
+  "actions": [
+    {
+      "label": "Continue",
+      "type": "button",
+      "color": "orange"
+    }
+  ]
+}
+
